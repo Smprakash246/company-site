@@ -108,5 +108,74 @@
       "Digital marketing",
       "Connect search, social media and landing pages in a campaign and track enquiries."
     ]
+  ],
+  "projects": [
+    {
+      "id": "kukoo",
+      "image": "kukoo-organics.png",
+      "alt": "Kukoo Organics shop with three food products and a shopping basket",
+      "filters": [
+        "Websites",
+        "AI",
+        "Marketing"
+      ],
+      "tags": [
+        "Online shop",
+        "WhatsApp ordering",
+        "AI assistant",
+        "SEO"
+      ]
+    },
+    {
+      "id": "kvn-traders",
+      "image": "kvn-traders.svg",
+      "filters": [
+        "Websites",
+        "Marketing"
+      ],
+      "tags": [
+        "Website",
+        "Google Ads",
+        "SEO",
+        "Google Business Profile"
+      ]
+    },
+    {
+      "id": "whatsapp-ai",
+      "image": "drocore-ai.png",
+      "alt": "Drocore AI page showing alerts sent to a dental reception team",
+      "filters": [
+        "AI"
+      ],
+      "tags": [
+        "WhatsApp AI",
+        "Patient reminders",
+        "Aftercare"
+      ],
+      "note": "Dental teams need to stay in touch between visits. We built a WhatsApp assistant for patient chats, aftercare, reminders and recalls.",
+      "url": "/drocore-ai"
+    },
+    {
+      "id": "colosseum",
+      "image": "colosseum-dental.svg",
+      "filters": [
+        "Marketing"
+      ],
+      "tags": [
+        "Digital marketing",
+        "Social media content"
+      ]
+    },
+    {
+      "id": "ido-uk",
+      "image": "ido-uk.svg",
+      "filters": [
+        "Marketing"
+      ],
+      "tags": [
+        "Digital marketing",
+        "Campaign creative"
+      ]
+    }
   ]
 }
