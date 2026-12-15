@@ -22,7 +22,7 @@ window.N = window.N || {};
     var here = location.pathname.replace(/^.*?\/(industries\/)?([^/]*)$/, '$1$2') || 'index.html';
     here = here.replace(/^(work|drocore-ai)\.html$/, '$1');
     return '<div class="wrap">' +
-      '<a class="logo" href="' + root + 'index.html" aria-label="' + N.esc(s.company) + ' home"><img src="' + root + 'assets/brand/drocore-logo-animated.svg" alt="' + N.esc(s.company) + '" width="142" height="36"></a>' +
+      '<a class="logo" href="' + root + 'index.html" aria-label="' + N.esc(s.company) + ' home"><img src="' + root + 'assets/brand/drocore-logo.svg" alt="' + N.esc(s.company) + '" width="142" height="36"></a>' +
       '<button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>' +
       '<nav class="nav" id="nav" aria-label="Main">' + NAV.map(function (n) {
         return '<a href="' + root + n[0] + '"' + (here === n[0] ? ' aria-current="page"' : '') + '>' + N.esc(n[1]) + '</a>';
@@ -46,7 +46,7 @@ window.N = window.N || {};
       var message = el.dataset.contact || 'Hi ' + s.company + ', I would like to discuss a project.';
       el.innerHTML = [s.phone, s.second_phone].map(function (phone) {
         return '<div class="contact-line"><a href="tel:' + phone.replace(/[^+0-9]/g, '') + '">' + N.esc(phone) + '</a>' +
-          '<a class="contact-wa" href="' + N.wa(message, phone) + '">WhatsApp<span class="visually-hidden"> ' + N.esc(phone) + '</span> ↗</a></div>';
+          '<a class="contact-wa" href="' + N.wa(message, phone) + '">WhatsApp<span class="visually-hidden"> ' + N.esc(phone) + '</span></a></div>';
       }).join('') + '<a href="mailto:' + N.esc(s.email) + '">' + N.esc(s.email) + '</a>';
     });
     document.querySelectorAll('[data-services]').forEach(function (el) {

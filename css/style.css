@@ -80,7 +80,7 @@ section { padding: 96px 0; border-bottom: 1px solid var(--line); }
 .hero .wrap { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 56px; align-items: center; }
 .hero h1 { margin-bottom: 26px; }
 .hero h1 span { display: block; }
-.hero h1 .dim { color: #8C8B84; }
+.hero h1 .dim { color: #77766F; }
 .hero .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 30px; }
 .hero .meta { margin-top: 40px; display: flex; gap: 28px; flex-wrap: wrap; }
 @media (max-width: 960px) { .hero .wrap { grid-template-columns: 1fr; } }
