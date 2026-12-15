@@ -201,6 +201,7 @@ footer a { color: inherit; }
 }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; scroll-behavior: auto !important; } }
 </style>
+<link rel="stylesheet" href="css/contact.css">
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -231,15 +232,15 @@ footer a { color: inherit; }
   <h2>Watch the patient's phone and your practice's phone together</h2>
   <p class="lead">Left: what your patient sees on WhatsApp. Right: what your dental nurse or reception receives. Pick a situation.</p>
   <div class="chips" id="chips" role="group" aria-label="Situations"></div>
-  <div class="namebox"><label for="clinic-name">Try it with your practice's name:</label><input id="clinic-name" value="Oakwood Dental" maxlength="40"></div>
+  <div class="namebox"><label for="clinic-name">Try it with your practice's name:</label><input id="clinic-name" value="Your practice" maxlength="40"></div>
   <div class="phones">
     <figure><figcaption>📱 Patient's WhatsApp</figcaption><div class="phone"><div class="screen">
-      <div class="wa-head"><span class="av" id="ai-initial">O</span><div><strong id="ai-name">Oakwood Dental AI</strong><small>online</small></div></div>
+      <div class="wa-head"><span class="av" id="ai-initial">Y</span><div><strong id="ai-name">Your practice AI</strong><small>online</small></div></div>
       <div class="thread" id="pt-thread" aria-live="polite"></div>
       <div class="compose" aria-hidden="true"><span>Message</span><b></b></div>
     </div></div></figure>
     <figure><figcaption>📱 Your reception's WhatsApp</figcaption><div class="phone"><div class="screen">
-      <div class="wa-head"><span class="av bell">🔔</span><div><strong id="alert-name">Oakwood Dental · Alerts</strong><small>from Drocore AI</small></div></div>
+      <div class="wa-head"><span class="av bell">🔔</span><div><strong id="alert-name">Your practice · Alerts</strong><small>from Drocore AI</small></div></div>
       <div class="thread" id="nurse-thread" aria-live="polite"></div>
       <div class="compose" aria-hidden="true"><span>Reply to the alert</span><b></b></div>
     </div></div></figure>
@@ -296,15 +297,15 @@ footer a { color: inherit; }
     <div class="card"><span class="ic">🌙</span><h3>Out-of-hours mode</h3><p>After hours, general advice and the first slot next morning. For dental emergencies, your emergency line or NHS 111 straight away.</p></div>
     <div class="card"><span class="ic">🧠</span><h3>Remembers each patient</h3><p>Treatment history, anxieties, family members, past chats. Nervous patients get extra reassurance.</p></div>
     <div class="card"><span class="ic">🎄</span><h3>Seasonal care</h3><p>Christmas, New Year and Easter messages with simple tooth-care tips, so your practice is remembered all year.</p></div>
-    <div class="card"><span class="ic">🛡️</span><h3>Stays on topic</h3><p>Won't write essays, answer junk or play games. One polite line, then silence, so your messaging costs stay low.</p></div>
+    <div class="card"><span class="ic">🛡️</span><h3>Stays on topic</h3><p>Won't write essays, answer unrelated questions. One polite line, then silence, so your messaging costs stay low.</p></div>
   </div>
   </div>
 </div></section>
 
 <section class="dark"><div class="wrap wom">
   <div class="qr">
-    <h3>Oakwood Dental</h3>
-    <p style="font-size:1rem;color:var(--ink)">Scan &amp; say Hi to <b>Oakwood Dental AI</b></p>
+    <h3>Your practice</h3>
+    <p style="font-size:1rem;color:var(--ink)">Scan &amp; say Hi to <b>Your practice AI</b></p>
     <svg viewBox="0 0 21 21" shape-rendering="crispEdges" aria-label="Sample QR code"><path fill="#10201B" d="M0 0h7v7H0zM1 1v5h5V1zM2 2h3v3H2zM14 0h7v7h-7zM15 1v5h5V1zM16 2h3v3h-3zM0 14h7v7H0zM1 15v5h5v-5zM2 16h3v3H2zM8 0h1v2H8zM10 1h2v1h-2zM9 3h2v2H9zM12 3h1v3h-1zM8 6h1v2H8zM10 6h1v1h-1zM8 8h3v1H8zM0 8h2v1H0zM3 8h2v2H3zM6 9h1v2H6zM1 10h1v2H1zM12 8h2v2h-2zM15 8h1v1h-1zM17 8h3v1h-3zM9 10h2v2H9zM13 11h3v1h-3zM18 10h2v2h-2zM3 12h3v1H3zM8 12h1v2H8zM11 13h2v1h-2zM15 13h1v3h-1zM17 13h2v1h-2zM10 15h2v2h-2zM13 15h1v1h-1zM17 15h3v1h-3zM8 17h1v3H8zM12 17h3v1h-3zM16 17h1v2h-1zM18 18h2v1h-2zM10 19h3v1h-3zM14 19h1v2h-1zM19 20h2v1h-2z"/></svg>
     <p>24-hour dental care on WhatsApp</p>
     <p style="margin-top:10px">Sample reception card</p>
@@ -326,8 +327,8 @@ footer a { color: inherit; }
   <div class="own">
     <div class="setup">
       <h3>Your practice's AI, set up for you</h3>
-      <div><span>Practice</span><b>Oakwood Dental</b></div>
-      <div><span>AI name</span><b>Oakwood Dental AI</b></div>
+      <div><span>Practice</span><b>Your practice</b></div>
+      <div><span>AI name</span><b>Your practice AI</b></div>
       <div><span>Dentist</span><b>Dr. Harris</b></div>
       <div><span>Opening hours</span><b>8:30 AM – 6 PM</b></div>
       <div><span>Alerts go to</span><b>Reception WhatsApp</b></div>
@@ -382,7 +383,7 @@ footer a { color: inherit; }
     <span class="eyebrow">Free demo</span>
     <h2>See your practice's AI working on your own phone.</h2>
     <p>We'll set up a demo with your practice's name, chat as a patient in front of you, and you'll get the alerts on your WhatsApp. Takes 15 minutes.</p>
-    <dl><dt>Email</dt><dd>business@drocore.in</dd><dt>Website</dt><dd>drocore.in</dd></dl>
+    <div data-contact></div>
   </div>
   <form class="form" id="demo-form">
     <div><label for="d-name">Your name</label><input id="d-name" required autocomplete="name"></div>
@@ -398,13 +399,14 @@ footer a { color: inherit; }
 
 <footer><div class="wrap">
   <span>© <span id="year">2026</span> Drocore</span>
-  <span>business@drocore.in</span>
+  <div data-contact></div>
   <a href="index.html">drocore.in</a>
 </div></footer>
 
+<script src="js/site.js"></script>
 <script>
 (function () {
-  var WA = '918056563551';
+
   var $ = function (id) { return document.getElementById(id); };
   $('year').textContent = new Date().getFullYear();
 
@@ -454,7 +456,7 @@ footer a { color: inherit; }
   var pt = $('pt-thread'), nurse = $('nurse-thread');
 
   function parts() {
-    var clinic = ($('clinic-name').value || 'Oakwood Dental').trim();
+    var clinic = ($('clinic-name').value || 'Your practice').trim();
     var base = clinic.replace(/\s*(dental|dentistry|dental practice|dental care|clinic|practice|surgery)\s*$/i, '') || clinic;
     return { clinic: clinic, ai: clinic + ' AI', doctor: 'The dentist', initial: base.charAt(0).toUpperCase() };
   }
@@ -509,7 +511,7 @@ footer a { color: inherit; }
     e.preventDefault();
     var v = function (id) { return $(id).value.trim(); };
     var msg = 'Hi Drocore, I would like a free demo of Drocore AI.\nName: ' + v('d-name') + '\nPractice: ' + v('d-clinic') + '\nWhatsApp: ' + v('d-phone') + '\nTown: ' + (v('d-city') || '-') + '\nPatients per month: ' + v('d-size') + (v('d-note') ? '\nNote: ' + v('d-note') : '');
-    window.open('https://wa.me/' + WA + '?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+    window.open(N.wa(msg), '_blank', 'noopener');
   });
 })();
 </script>

@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Contact us in Ganapathy, Coimbatore</title>
-<meta name="description" content="Talk to our team on WhatsApp, phone or email, or visit our office in Ganapathy, Coimbatore.">
-<meta property="og:title" content="Contact us in Ganapathy, Coimbatore">
-<meta property="og:description" content="Talk to our team on WhatsApp, phone or email, or visit our office in Ganapathy, Coimbatore.">
+<title>Contact Drocore</title>
+<meta name="description" content="Discuss a project with our team on WhatsApp, by phone or by email.">
+<meta property="og:title" content="Contact Drocore">
+<meta property="og:description" content="Discuss a project with our team on WhatsApp, by phone or by email.">
 <meta property="og:image" content="https://drocore.in/assets/og.png">
 <meta name="theme-color" content="#F4F3EE">
 <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
@@ -24,13 +24,11 @@
   <div><label for="f-name">Your name</label><input id="f-name" required autocomplete="name"></div>
   <div><label for="f-biz">Business name</label><input id="f-biz" required autocomplete="organization"></div>
   <div><label for="f-phone">Phone</label><input id="f-phone" type="tel" required autocomplete="tel"></div>
-  <div><label for="f-need">What do you need?</label><select id="f-need"><option>Website</option><option>Google Ads</option><option>Google Business Profile</option><option>Drocore AI for my clinic</option><option>Social media</option><option>Video or animation</option><option>Not sure yet</option></select></div>
+  <div><label for="f-need">What do you need?</label><select id="f-need"><option>Not sure yet</option></select></div>
   <div><label for="f-msg">Anything else (optional)</label><textarea id="f-msg"></textarea></div>
   <div><button class="btn wa">Send on WhatsApp</button></div>
 </form>
-<div><dl class="kv" style="grid-template-columns:110px 1fr;font-size:1.05rem">
-<dt>WHATSAPP</dt><dd data-site="phone"></dd><dt>EMAIL</dt><dd data-site="email"></dd><dt>OFFICE</dt><dd data-site="address"></dd><dt>HOURS</dt><dd data-site="hours"></dd></dl>
-<div class="office-map"><p>Find our office in Ganapathy, Coimbatore.</p><div class="actions"><a class="btn line small" id="map-link" href="#" target="_blank" rel="noopener noreferrer">Open in Google Maps</a><button class="btn small" id="load-map" type="button">Show map</button></div><iframe id="map" title="Office location map" hidden style="margin-top:28px" referrerpolicy="no-referrer-when-downgrade"></iframe></div></div>
+<div data-contact></div>
 </div></section>
 </main>
 <footer class="site-footer" id="site-footer"></footer>
@@ -39,11 +37,7 @@
 <script>N.load().then(function (s) { if (document.title.indexOf(s.company) < 0) document.title += ' · ' + s.company; });</script>
 <script>
 N.load().then(function (s) {
-  document.getElementById('map-link').href = s.map_embed.replace('&output=embed', '');
-  document.getElementById('load-map').addEventListener('click', function () {
-    var map = document.getElementById('map');
-    map.src = s.map_embed; map.hidden = false; this.hidden = true;
-  });
+  s.services.forEach(function (service) { document.getElementById('f-need').add(new Option(service[0])); });
   document.getElementById('lead').addEventListener('submit', function (e) {
     e.preventDefault();
     var v = function (id) { return document.getElementById(id).value.trim(); };
