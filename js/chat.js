@@ -20,7 +20,7 @@
     document.body.append(fab, panel);
 
     var log = panel.querySelector('.chat-log'), chips = panel.querySelector('.chips'), input = panel.querySelector('input');
-    chips.innerHTML = ['What services do you offer?', 'Who are your clients?', 'Where is your office?'].map(function (c) {
+    chips.innerHTML = ['What services do you offer?', 'Who are your clients?', 'How do I start a project?'].map(function (c) {
       return '<button type="button" class="chip">' + N.esc(c) + '</button>';
     }).join('');
 
@@ -64,7 +64,7 @@
         .then(function () { busy = false; sendButton.disabled = false; });
     }
 
-    render('bot', 'Hi! I’m the ' + title + '. Ask about our services, companies, how we work or our Coimbatore office. For a quote, continue on WhatsApp after a free audit.');
+    render('bot', 'Hi! I’m the ' + title + '. Ask about our services, clients or how we work. For a quote, continue on WhatsApp after a free audit.');
     fab.addEventListener('click', function () { panel.classList.contains('open') ? close() : open(); });
     panel.querySelector('.close').addEventListener('click', close);
     chips.addEventListener('click', function (e) { var c = e.target.closest('.chip'); if (c) send(c.textContent); });

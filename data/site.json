@@ -5,41 +5,38 @@
   "phone": "+91 80565 63551",
   "whatsapp": "918056563551",
   "email": "business@drocore.in",
-  "address": "Ganapathy, Coimbatore, Tamil Nadu",
-  "hours": "Monday to Saturday, 9:30 am to 7 pm",
-  "map_embed": "https://www.google.com/maps?q=Ganapathy,+Coimbatore&output=embed",
   "site_url": "https://drocore.in",
   "kukoo_url": "https://kukooorganics.com",
-  "game": "Oops Kitchen",
   "companies": [
     {
       "id": "kukoo",
       "name": "Kukoo Organics",
-      "sector": "Homemade food brand · Coimbatore",
+      "sector": "Homemade food brand · India",
       "services": [
-        "Website & online shop",
+        "Website development",
         "WhatsApp ordering",
+        "AI product assistant",
         "SEO",
         "Google Ads",
-        "Social media"
+        "Social media content"
       ],
-      "quote": "We only sold offline before. Drocore built our online shop, set up WhatsApp ordering and now runs our SEO and Google Ads, so new customers can find us and order online.",
-      "quote_by": "Priya, Owner, Kukoo Organics",
-      "url": "kukoo_url"
+      "url": "kukoo_url",
+      "country": "India",
+      "note": "Customers needed a way to choose products and order online. We built a shop with an AI assistant for product questions and a basket that sends orders to WhatsApp."
     },
     {
       "id": "kvn-traders",
       "name": "KVN Traders",
-      "sector": "Trading business · Coimbatore",
+      "sector": "Trading business · India",
       "services": [
         "Website",
         "SEO",
         "Google Ads",
         "Google Business Profile"
       ],
-      "quote": "Drocore looks after our website, SEO and Google Ads and keeps us updated every month, so we can focus on running the business.",
-      "quote_by": "",
-      "url": "https://www.kvntrades.com"
+      "url": "https://kvntrades.com",
+      "country": "India",
+      "note": "The team wanted one partner for their website and digital marketing. We manage the website, Google Business Profile, search campaigns and SEO."
     },
     {
       "id": "colosseum",
@@ -51,7 +48,8 @@
         "Online visibility"
       ],
       "url": "https://www.colosseumdental.com",
-      "note": "We support their UK dental practices with digital marketing: social media content, campaign creatives and work that keeps their practices visible to patients searching online."
+      "note": "The UK practices needed consistent content for patients. We created social posts and campaign materials for their dental marketing.",
+      "country": "United Kingdom"
     },
     {
       "id": "ido-uk",
@@ -63,8 +61,121 @@
         "Online visibility"
       ],
       "url": "https://ido-uk.co.uk",
-      "note": "We support their UK team with digital marketing: social media posts, campaign creatives and content that keeps their brand consistent and visible online."
+      "note": "The UK team needed a consistent voice across campaigns. We wrote social posts and created visuals for their dental marketing.",
+      "country": "United Kingdom"
     }
   ],
-  "product": "Drocore AI"
+  "product": "Drocore AI",
+  "second_phone": "+91 93442 52705",
+  "services": [
+    [
+      "Website development",
+      "Give visitors a clear way to shop, book an appointment or ask for a quote from their phone."
+    ],
+    [
+      "Mobile app development",
+      "Plan the screens, build the app and prepare it for Android and iOS."
+    ],
+    [
+      "Google Ads and SEO",
+      "Reach people searching for your services with targeted ads and pages that answer their questions."
+    ],
+    [
+      "Google Business Profile",
+      "Keep business hours, photos and services up to date on Google Search and Maps."
+    ],
+    [
+      "Social media content",
+      "Plan a publishing calendar and turn your ideas into posts, captions and short videos."
+    ],
+    [
+      "AI automation and chatbots",
+      "Answer questions on WhatsApp and your website, send reminders and pass enquiries to your team."
+    ],
+    [
+      "2D animation and video",
+      "Show how a service works with storyboards, animation and voice-over."
+    ],
+    [
+      "SaaS explainer videos",
+      "Walk viewers through a product feature, from the first click to the finished task."
+    ],
+    [
+      "Content and script writing",
+      "Turn your expertise into website copy, articles and scripts that sound natural aloud."
+    ],
+    [
+      "Digital marketing",
+      "Connect search, social media and landing pages in a campaign and track enquiries."
+    ]
+  ],
+  "projects": [
+    {
+      "id": "kukoo",
+      "image": "kukoo-organics.png",
+      "alt": "Kukoo Organics shop with three food products and a shopping basket",
+      "filters": [
+        "Websites",
+        "AI",
+        "Marketing"
+      ],
+      "tags": [
+        "Online shop",
+        "WhatsApp ordering",
+        "AI assistant",
+        "SEO"
+      ]
+    },
+    {
+      "id": "kvn-traders",
+      "image": "kvn-traders.svg",
+      "filters": [
+        "Websites",
+        "Marketing"
+      ],
+      "tags": [
+        "Website",
+        "Google Ads",
+        "SEO",
+        "Google Business Profile"
+      ]
+    },
+    {
+      "id": "whatsapp-ai",
+      "image": "drocore-ai.png",
+      "alt": "Drocore AI page showing alerts sent to a dental reception team",
+      "filters": [
+        "AI"
+      ],
+      "tags": [
+        "WhatsApp AI",
+        "Patient reminders",
+        "Aftercare"
+      ],
+      "note": "Dental teams need to stay in touch between visits. We built a WhatsApp assistant for patient chats, aftercare, reminders and recalls.",
+      "url": "/drocore-ai"
+    },
+    {
+      "id": "colosseum",
+      "image": "colosseum-dental.svg",
+      "filters": [
+        "Marketing"
+      ],
+      "tags": [
+        "Digital marketing",
+        "Social media content"
+      ]
+    },
+    {
+      "id": "ido-uk",
+      "image": "ido-uk.svg",
+      "filters": [
+        "Marketing"
+      ],
+      "tags": [
+        "Digital marketing",
+        "Campaign creative"
+      ]
+    }
+  ]
 }

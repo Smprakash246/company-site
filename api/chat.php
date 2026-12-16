@@ -83,19 +83,19 @@ if (!$contents || end($contents)['role'] !== 'user') {
 $companies = [];
 foreach ($site['companies'] ?? [] as $company) {
     $url = $site[$company['url']] ?? $company['url'];
-    $companies[] = ($company['name'] ?? '') . ': ' . ($company['description'] ?? '')
+    $companies[] = ($company['name'] ?? '') . ': ' . ($company['note'] ?? '')
         . (!empty($company['work']) ? ' We built: ' . $company['work'] . '.' : '')
         . ($url !== '' ? ' Website: ' . $url : ' Website: coming soon');
 }
 $system = strtr((string) @file_get_contents(__DIR__ . '/prompts/company.txt'), [
     '{{COMPANY}}' => $site['company'] ?? '',
     '{{COMPANIES}}' => implode("\n", $companies),
-    '{{GAME}}' => $site['game'] ?? '',
+    '{{SERVICES}}' => implode("\n", array_map(fn($service) => implode(' — ', $service), $site['services'])),
     '{{SITE}}' => $site['site_url'] ?? '',
     '{{WHATSAPP}}' => 'https://wa.me/' . preg_replace('/\D/', '', (string) ($site['whatsapp'] ?? '')),
-    '{{ADDRESS}}' => $site['address'] ?? '',
+    '{{SECOND_PHONE}}' => $site['second_phone'] ?? '',
     '{{PHONE}}' => $phone,
-    '{{HOURS}}' => $site['hours'] ?? '',
+    '{{EMAIL}}' => $site['email'] ?? '',
 ]);
 
 $payload = [

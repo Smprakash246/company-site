@@ -1,0 +1,6 @@
+[data-contact] { display: grid; gap: 10px; width: fit-content; max-width: 100%; align-content: start; }
+.contact-line { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 16px; font-size: 1rem; }
+.contact-line a { white-space: nowrap; color: inherit; text-decoration: none; }
+.contact-line .contact-wa { font-size: .88rem; font-weight: 600; background: #ff5a1f; color: #111214; border-radius: 4px; padding: 10px 13px; }
+.contact-line a:hover { text-decoration: underline; }
+.contact-wa .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }

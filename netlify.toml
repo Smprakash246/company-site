@@ -1,0 +1,14 @@
+# Publish only public frontend assets. Never publish the PHP backend as static files.
+[build]
+  command = "mkdir -p dist && cp ./*.html robots.txt sitemap.xml dist/ && cp -R assets css data industries js dist/"
+  publish = "dist"
+
+[[redirects]]
+  from = "/work"
+  to = "/work.html"
+  status = 200
+
+[[redirects]]
+  from = "/drocore-ai"
+  to = "/drocore-ai.html"
+  status = 200

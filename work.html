@@ -3,37 +3,56 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Our work: websites, AI assistants and games</title>
-<meta name="description" content="Projects by our Coimbatore team: a homemade food online shop, our mobile cooking game and WhatsApp AI patient care for clinics.">
-<meta property="og:title" content="Our work: websites, AI assistants and games">
-<meta property="og:description" content="Projects by our Coimbatore team: a homemade food online shop, our mobile cooking game and WhatsApp AI patient care for clinics.">
+<title>Selected work | Drocore</title>
+<meta name="description" content="Explore Drocore’s online shops, websites, WhatsApp assistants and UK dental marketing work.">
+<meta property="og:title" content="Selected work | Drocore">
+<meta property="og:description" content="See how we help customers place orders, patients stay in touch and businesses reach their audience.">
+<link rel="canonical" href="https://drocore.in/work">
 <meta property="og:image" content="https://drocore.in/assets/og.png">
 <meta name="theme-color" content="#F4F3EE">
 <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
 <link rel="stylesheet" href="css/fonts.css">
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/work.css">
 </head>
 <body data-root="">
 <a class="visually-hidden" href="#main">Skip to content</a>
 <header class="site-header" id="site-header"></header>
 <main id="main">
-<section class="page-head grid-bg"><div class="wrap"><span class="label">Work</span><h1>What we've built so far.</h1></div></section>
-<section style="padding-top:0"><div class="wrap">
-<article class="case" id="kukoo"><div class="shot"><img src="assets/work/kukoo-organics.png" alt="Homemade food online shop" width="1440" height="721" loading="lazy"></div><div><h2 data-company="kukoo"></h2>
-<dl class="kv"><dt>PROBLEM</dt><dd>A Coimbatore homemade food brand selling only offline wanted to take orders online without a complicated store.</dd><dt>WE BUILT</dt><dd>A shop with a basket, one-tap WhatsApp ordering, product pages, and an AI assistant that answers questions about the products.</dd></dl>
-<p style="margin-top:22px"><a class="btn line small" data-href="kukoo_url" href="#">Visit the shop</a></p></div></article>
-<article class="case" id="oops-kitchen"><div class="shot"><div class="game-tile"><span data-site="game"></span></div></div><div><h2 data-site="game"></h2>
-<dl class="kv"><dt>WHAT</dt><dd>A mobile cooking-shop game for Android and iOS, where customers react in funny ways to what you serve.</dd><dt>WE BUILT</dt><dd>Game design, art direction and development.</dd><dt>STATUS</dt><dd>In development</dd></dl></div></article>
-<article class="case" id="whatsapp-ai"><div class="shot"><div class="chat-tile"><i></i><i></i><i></i><i></i><i></i></div></div><div><h2>Drocore AI</h2>
-<dl class="kv"><dt>WHAT</dt><dd>Our own WhatsApp AI patient care for clinics.</dd><dt>WE BUILT</dt><dd>Product design, WhatsApp AI assistant and clinic app.</dd></dl>
-<p style="margin-top:22px"><a class="btn signal small" href="drocore-ai.html">See Drocore AI</a></p>
-<p style="margin-top:22px"><a class="btn signal small" href="industries/healthcare.html">See how it works</a></p></div></article>
-</div></section>
+<section class="folio">
+  <div class="wrap">
+    <div class="folio-head">
+      <h1>Selected <em>work.</em></h1>
+      <p>From ordering food on WhatsApp to following up after a dental visit, here’s what we’ve built and who it’s for.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button type="button" aria-pressed="true">All</button>
+      <button type="button" aria-pressed="false">Websites</button>
+      <button type="button" aria-pressed="false">AI</button>
+      <button type="button" aria-pressed="false">Marketing</button>
+      <span class="mono" role="status"></span>
+    </div>
+    <div id="projects"></div>
+  </div>
+</section>
+<section class="capabilities">
+  <div class="wrap">
+    <span class="label">Services</span>
+    <h2>What we can do for you.</h2>
+    <ul id="capabilities"></ul>
+  </div>
+</section>
+<section class="dark cta">
+  <div class="wrap split">
+    <div><h2>Start a project</h2><p>Tell us what you want to make, who it’s for and when you need it.</p></div>
+    <div data-contact="Hi Drocore, I’d like to start a project."></div>
+  </div>
+</section>
 </main>
 <footer class="site-footer" id="site-footer"></footer>
 <script src="js/site.js"></script>
 <script src="js/chat.js"></script>
-<script>N.load().then(function (s) { if (document.title.indexOf(s.company) < 0) document.title += ' · ' + s.company; });</script>
+<script src="js/work.js"></script>
 </body>
 </html>
