@@ -4,15 +4,14 @@ Read this file and the whole repository before changing code. Work in small, foc
 
 ## Identity and purpose
 
-Drocore is an IT and digital marketing company in Ganapathy, Coimbatore, Tamil Nadu. The site serves local businesses across healthcare and clinics, food and retail, and local services. Its headline is “Websites, ads and AI that grow local businesses.”
+Drocore is a digital team based in Ganapathy, Coimbatore, Tamil Nadu. The site serves businesses in India as well as international clients, with a focus on the US, UK, Canada, Europe and Australia. Use the current positioning and service list in `data/site.json` and the active site copy. Do not revert to local-only messaging.
 
-Services: website development, Google Ads and local SEO, Google Business Profile, social media, AI automation and chatbots, 2D animation and video, and game development. Preserve the home services section.
+The portfolio at `/work` shows approved client case studies and Drocore AI, our in-house WhatsApp product for dental clinics (`/drocore-ai`). Pair client projects with their company IDs in `data/site.json`, use approved project imagery, and keep service and result claims accurate. Preserve the existing `.html` URLs alongside the clean routes.
 
-The home page and clients.html render the companies array from data/site.json as **clients** ("Brands we build for"), each with a "WE BUILT" line:
-- Kukoo Organics: homemade food brand from Coimbatore (moringa leaf powder, dal powder, idli powder). URL via kukoo_url. No Tamil product names.
-- Oops Kitchen: cooking-shop mobile game for Android and iOS. No URL yet, so the card shows "Coming soon".
+### Game projects
 
-Work shows the same clients plus Drocore's own WhatsApp AI for clinics (no external brand name; it links to industries/healthcare.html). assets/work/kukoo-organics.png must be a current screenshot of the live Kukoo site. The patient journey belongs only on industries/healthcare.html. The home hero shows a Drocore AI promo card (dental WhatsApp chat, linking to drocore-ai.html). No "example", "sample" or "illustrative" labels anywhere.
+- Oops Kitchen was an unsuccessful past project. Do not list it as a client, an active product, a case study, or a “Coming soon” project.
+- A new game is in development and is not finished. Keep it off the public site and out of the visitor-facing assistant until the owner approves a public announcement or portfolio listing. Do not imply that it has launched or add an unconfirmed title, link, or release date.
 
 ## Hard rules
 
@@ -42,4 +41,4 @@ Preserve server-side prompt ownership, POST-only handling, history and message l
 
 ## Verification and delivery
 
-Run php -S localhost:8000 from the repository. Check every page, including clients.html and 404.html, at 390px and 1366px. Fix overflow, navigation, keyboard/focus issues and console errors. Verify the assistant's no-key fallback without committing a real key. Check all local links and confirm deleted page/demo references are absent. Keep README deployment guidance current. Commit in small steps and push to main when requested.
+Run `php -S localhost:8000 dev-router.php` from the repository. Check every current page, including `/work`, `/drocore-ai`, and `404.html`, at 390px and 1366px. Fix overflow, navigation, keyboard/focus issues and console errors. Verify the assistant's no-key fallback without committing a real key. Check all local links and confirm deleted page/demo references are absent. Keep README deployment guidance current. Commit in small steps and push to main when requested.
